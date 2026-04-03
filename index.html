@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="assets/css/style.css">
+   
+    <title>Conversor de Monedas</title> 
+
+</head>
+<body>
+    <h1>Conversor de Monedas</h1>   
+
+    <div class="container">
+        <input type="number" id="input" placeholder="Ingrese el valor en CLP" class="input-field">
+        
+        <select id="tipoMoneda" class="select-field">
+            <option value="dolar">Dólar</option>
+            <option value="euro">Euro</option>
+            <option value="uf">UF</option>
+            <option value="utm">UTM</option>
+           
+        </select>
+        
+        <button id="convert" class="btn">Convert</button>
+        
+        <p id="result" class="result">El valor convertido es</p>
+    </div>
+
+    <div class="grafica-container">
+        <h2>Gráfico de Tasas de Cambio</h2>
+        <canvas id="exchangeChart"></canvas>
+    </div>
+    
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
